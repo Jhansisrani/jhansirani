@@ -73,19 +73,6 @@ I'm particularly interested in building data pipelines that prepare structured a
 
 Completed **8 Databricks Academy courses** in October 2026 while preparing for the **Databricks Certified Data Engineer Associate** exam.
 
-
-| # | Course | Completed |
-|---|--------|-----------|
-| 1 | Data Ingestion with Lakeflow Connect | 2026-10-11 |
-| 2 | Deploy Workloads with Lakeflow Jobs | 2026-10-12 |
-| 3 | Build Data Pipelines with Spark Declarative Pipelines | 2026-10-13 |
-| 4 | Advanced Techniques with Spark Declarative Pipelines | 2026-10-13 |
-| 5 | DevOps Essentials for Data Engineering | 2026-10-14 |
-| 6 | Automated Deployment with Declarative Automation Bundles | 2026-10-17 |
-| 7 | Databricks Data Privacy | 2026-10-20 |
-| 8 | Databricks Performance Optimization | 2026-10-24 |
-
-
 ---
 
 
@@ -122,7 +109,7 @@ End-to-end practice project demonstrating automated S3 ingestion, Snowflake ELT 
 
 End-to-end data analytics project involving user activity log analysis, data extraction, cleansing, transformation and reconciliation. Processed and validated large datasets by identifying active users, handling error records, matching user IDs, resolving missing values and performing currency conversion. Delivered consolidated analytical datasets and a CFO dashboard to support financial reporting and business insights.
 
-➡️ [View Project Repository]([https://github.com/Jhansisrani/snowflake-elt-cdc-pipeline](https://github.com/Jhansisrani/iStudio-Data-Analytics-Internship/tree/main/Enterprise-Data-Architecture-Financial-Reconciliation)
+➡️ [View Project Repository](https://github.com/Jhansisrani/iStudio-Data-Analytics-Internship/tree/main/Enterprise-Data-Architecture-Financial-Reconciliation)
 
 ---
 
