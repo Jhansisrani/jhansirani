@@ -115,6 +115,14 @@ End-to-end practice project demonstrating automated S3 ingestion, Snowflake ELT 
 
 ➡️ [View Project Repository](https://github.com/Jhansisrani/snowflake-elt-cdc-pipeline)
 
+
+### 🔹 Enterprise Data Reconciliation & Analytics – Data Analytics Internship
+
+`Python` `Pandas` `SQL` `Data Cleaning` `Data Validation` `Data Reconciliation` `Data Transformation` `Data Analysis` `Data Visualization`
+
+End-to-end data analytics project involving user activity log analysis, data extraction, cleansing, transformation and reconciliation. Processed and validated large datasets by identifying active users, handling error records, matching user IDs, resolving missing values and performing currency conversion. Delivered consolidated analytical datasets and a CFO dashboard to support financial reporting and business insights.
+
+➡️ [View Project Repository]([https://github.com/Jhansisrani/snowflake-elt-cdc-pipeline](https://github.com/Jhansisrani/iStudio-Data-Analytics-Internship/tree/main/Enterprise-Data-Architecture-Financial-Reconciliation))
 ---
 
 ## 📚 Data Engineering Learning
